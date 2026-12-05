@@ -1,0 +1,13 @@
+{
+  "name": "mneme-vault-template",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An Obsidian vault template for individual thoughts with Mneme.",
+  "license": "0BSD",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node tools/validate-template.mjs",
+    "refresh-plugins": "node tools/refresh-plugins.mjs"
+  }
+}

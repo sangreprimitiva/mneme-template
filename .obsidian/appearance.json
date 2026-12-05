@@ -1,0 +1,10 @@
+{
+  "accentColor": "#c9221c",
+  "theme": "moonstone",
+  "baseFontSize": 18,
+  "interfaceFontFamily": "Arial, Helvetica, sans-serif",
+  "textFontFamily": "Arial, Helvetica, sans-serif",
+  "monospaceFontFamily": "Consolas, monospace",
+  "nativeMenus": false,
+  "showRibbon": false
+}

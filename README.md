@@ -1,0 +1,125 @@
+<p align="center">
+  <img src="docs/assets/mneme.svg" width="88" height="77" alt="Mneme logo">
+</p>
+
+<h1 align="center">Mneme Vault Template</h1>
+
+<p align="center">An Obsidian vault for individual thoughts, ideas, and observations.</p>
+
+Start with a complete Mneme workspace: a chronological note archive, a calendar, text and tag search, and the native Obsidian editor. Each thought remains an independent Markdown file in your own vault.
+
+[Get started](#get-started) · [Features](#features) · [Synchronization](#optional-synchronization) · [Related projects](#related-projects)
+
+![Mneme archive and note view](docs/assets/mneme-overview.png)
+
+## Get started
+
+Requires **Obsidian 1.11.4 or later**.
+
+1. Select **Use this template → Create a new repository** on GitHub, or download this repository as a ZIP and extract it into a new folder. Choose a private repository if you plan to store personal notes there.
+2. Open that folder as a vault in Obsidian. The repository root is the vault root; keep the included `.obsidian` folder when copying or extracting files.
+3. Enable the included **Mneme** and **GitHub App Sync** plugins under **Settings → Community plugins** when prompted.
+4. Create your first thought with the main button or **Ctrl/Cmd + N**.
+
+The plugins are already compiled and included. You do not need Node.js, Git, or a build step to use the vault. The template contains no notes, account settings, authorization tokens, or device-specific workspace state.
+
+## Features
+
+- **One thought per file.** New notes use `YYYY-MM-DD-hh-mm-ss.md`, with the filename recording the local date and time of creation.
+- **Chronological previews.** Browse titles, dates, opening text, tags, and image thumbnails from newest to oldest.
+- **A calendar at three scales.** Navigate by day, month, or year. Markers identify periods containing notes.
+- **Text and tag search.** Find words, quoted phrases, and tags such as `#ideas` or `#ideas/design`.
+- **Reading and editing.** Existing notes open in reading mode. New notes open with a heading ready for the title.
+- **Save and return to reading.** Select Save or press **Ctrl/Cmd + Enter** in the editor. Obsidian's normal automatic saving remains active.
+- **Recoverable deletion.** Two confirmations precede moving a note to the vault's local `.trash` folder.
+
+Only Markdown files in the vault root that match the timestamp format appear in Mneme's archive. Attachments are stored in `Adjuntos/`; other files remain accessible through the standard Obsidian workspace.
+
+## Language
+
+Mneme supports **English** and **Español**. By default it follows the system's primary language: Spanish and English are detected automatically, and other system languages use English.
+
+Open **Settings → Mneme** to select the system default, English, or Español manually. Changes apply immediately without reopening your notes.
+
+## Keyboard shortcuts
+
+| Action | Shortcut |
+| --- | --- |
+| Create a thought | Ctrl/Cmd + N |
+| Search the archive | Ctrl/Cmd + Shift + F |
+| Save and return to reading | Ctrl/Cmd + Enter inside the editor |
+| Toggle the standard Obsidian workspace | Ctrl/Cmd + Shift + M |
+
+The workspace toggle is configured by this template. You can change these assignments in **Settings → Hotkeys**.
+
+## Use the standard Obsidian workspace
+
+Press **Ctrl/Cmd + Shift + M**, or use the options menu at the bottom of Mneme's sidebar, to restore Obsidian's standard interface. From there, you can open the vault switcher, access other files, and use Obsidian's usual controls.
+
+Disabling Mneme also restores the standard interface. Your notes remain ordinary Markdown files in their original locations.
+
+## Optional synchronization
+
+Mneme works locally without a GitHub account. The included [GitHub App Sync](https://github.com/sangreprimitiva/obsidian-github-app-sync) plugin can synchronize your vault with a private GitHub repository.
+
+1. Use your own private repository for the vault. It must have an initial commit and a `main` branch.
+2. Register a GitHub App with **Contents: Read and write**, **Device Flow** enabled, and webhooks disabled.
+3. Install the App only on the repository you want to synchronize.
+4. In **Settings → GitHub App Sync**, enter the repository URL and the App's public Client ID, then authorize the device.
+
+No client secret or private key is needed. Each device authorizes separately, and its tokens are stored in Obsidian SecretStorage. See the [complete setup guide](https://github.com/sangreprimitiva/obsidian-github-app-sync#connect-github) for configuration, conflicts, exclusions, and recovery.
+
+Synchronization can propagate deletions. Local recovery copies are kept in `.github-app-sync-backups/`, deleted notes go to `.trash/`, and GitHub retains commit history. Account settings, workspaces, credentials, local backups, and trash are excluded from synchronization.
+
+## What's included
+
+```text
+.obsidian/
+  app.json
+  appearance.json
+  community-plugins.json
+  core-plugins.json
+  hotkeys.json
+  plugins/
+    mneme/           # Mneme installation files
+    github-app-sync/      # GitHub App Sync installation files
+Adjuntos/
+  mneme.svg
+plugins.lock.json    # Installed versions and SHA-256 checksums
+```
+
+The template includes the configuration, shortcuts, logo, and installable plugin files. Plugin source code lives in the separate TypeScript repositories below. The included versions and checksums are recorded in [plugins.lock.json](plugins.lock.json).
+
+## Related projects
+
+| Project | Purpose |
+| --- | --- |
+| [Mneme](https://github.com/sangreprimitiva/obsidian-mneme) | The Obsidian plugin that provides the thought archive and workspace. |
+| [GitHub App Sync](https://github.com/sangreprimitiva/obsidian-github-app-sync) | GitHub synchronization, device authorization, and conflict recovery. |
+
+The plugins can also be installed independently in an existing vault. This template provides a configured starting point with both plugins included.
+
+## Maintain the template
+
+Use **Node.js 22 or later** to validate or update the template. No package installation is required for these tools.
+
+```sh
+npm run check
+```
+
+Validation checks plugin checksums, portable configuration, and the absence of notes, credentials, or device-specific state. This check is intended for maintaining the reusable template; a personal vault will naturally contain additional files.
+
+To update the included plugins, place their source repositories beside this repository, install their dependencies, and run each production build. Then run:
+
+```sh
+npm run refresh-plugins
+npm run check
+```
+
+Commit the updated installation files together with `plugins.lock.json`. The template includes compiled artifacts so it can be used immediately; the plugin repositories distribute those artifacts through releases.
+
+See [Contributing](CONTRIBUTING.md) for the update process and [Security](SECURITY.md) for handling sensitive files.
+
+## License
+
+[0BSD](LICENSE). Each plugin includes its own license and provenance documentation.

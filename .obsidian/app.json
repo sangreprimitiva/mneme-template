@@ -1,0 +1,14 @@
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "root",
+  "attachmentFolderPath": "Adjuntos",
+  "showInlineTitle": false,
+  "showLineNumber": false,
+  "readableLineLength": true,
+  "livePreview": true,
+  "defaultViewMode": "preview",
+  "strictLineBreaks": false,
+  "spellcheck": true,
+  "promptDelete": true,
+  "trashOption": "local"
+}
