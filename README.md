@@ -25,7 +25,7 @@ The plugins are already compiled and included. You do not need Node.js, Git, or 
 
 ## Features
 
-- **One thought per file.** New notes use `YYYY-MM-DD-hh-mm-ss.md`, with the filename recording the local date and time of creation.
+- **One thought per file.** New notes use `Pensamientos/YYYY/MM/YYYY-MM-DD-hh-mm-ss.md`, with the filename recording the local date and time of creation.
 - **Chronological previews.** Browse titles, dates, opening text, tags, and image thumbnails from newest to oldest.
 - **A calendar at three scales.** Navigate by day, month, or year. Markers identify periods containing notes.
 - **Text and tag search.** Find words, quoted phrases, and tags such as `#ideas` or `#ideas/design`.
@@ -33,7 +33,20 @@ The plugins are already compiled and included. You do not need Node.js, Git, or 
 - **Save and return to reading.** Select Save or press **Ctrl/Cmd + Enter** in the editor. Obsidian's normal automatic saving remains active.
 - **Confirmed deletion.** Two confirmations identify the note before deletion. Mneme follows the file deletion preference selected in Obsidian.
 
-Only Markdown files in the vault root that match the timestamp format appear in Mneme's archive. Attachments are stored in `Adjuntos/`; other files remain accessible through the standard Obsidian workspace.
+Mneme creates `Pensamientos`, year folders, and two-digit month folders when the first note for that period is written. The template contains no pre-created years, months, or sample thoughts. All notes remain available together in the archive, calendar, and text or tag search. Their filenames determine their dates; moving a note does not change its date.
+
+```text
+Pensamientos/
+  2026/
+    11/
+      2026-11-08-09-15-30.md
+    12/
+      2026-12-05-18-42-09.md
+```
+
+This is an example of the structure created during use, not sample files included in the template. The `Pensamientos` folder name is independent of the interface language. Attachments are stored in `Adjuntos/`; other files remain accessible through the standard Obsidian workspace.
+
+The included Mneme plugin also supports upgrades from older vaults: timestamp notes in the vault root are organized automatically. Existing destination files are never overwritten; a root note that cannot be moved remains visible in the archive and search. Timestamp notes anywhere within `Pensamientos` keep working even if their folder names do not match the date encoded in the filename.
 
 ## Language
 
