@@ -14,7 +14,7 @@ Start with a complete Mneme workspace: a chronological note archive, a calendar,
 
 ## Get started
 
-Requires **Obsidian 1.11.4 or later**.
+Requires **Obsidian 1.13.0 or later**.
 
 1. Select **Use this template → Create a new repository** on GitHub, or download this repository as a ZIP and extract it into a new folder. Choose a private repository if you plan to store personal notes there.
 2. Open that folder as a vault in Obsidian. The repository root is the vault root; keep the included `.obsidian` folder when copying or extracting files.
