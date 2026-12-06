@@ -3,25 +3,25 @@
   "plugins": [
     {
       "id": "mneme",
-      "version": "1.4.1",
+      "version": "1.4.3",
       "minAppVersion": "1.13.0",
       "repository": "sangreprimitiva/obsidian-mneme",
-      "tag": "1.4.1",
+      "tag": "1.4.3",
       "sha256": {
-        "main.js": "95411e6f695ef0fc7c75f2af810fd8d6fe3ddafcb8553c39d7fd1439ded20090",
-        "manifest.json": "e7c4e10ffa4459313937b76adb03a43b5735852912cd4af0a170a933751c3029",
-        "styles.css": "00900a2349b6468354aff88b436ece940b5a5315953e25c93b50cce9671c75ba"
+        "main.js": "7c865a305a7fb0831645af1edf736ba892c2de9aa3d027adc14ce967070124e0",
+        "manifest.json": "d19d8274204476c7db6ec2e1eef73fe536cfffb4a05d5518ed387ab1191306fc",
+        "styles.css": "fc97e83d462d81eb27d0c444df862d92f63b8c5319e621b203221d04af91e7c2"
       }
     },
     {
       "id": "github-app-sync",
-      "version": "1.1.1",
-      "minAppVersion": "1.11.4",
+      "version": "1.2.2",
+      "minAppVersion": "1.13.0",
       "repository": "sangreprimitiva/obsidian-github-app-sync",
-      "tag": "1.1.1",
+      "tag": "1.2.2",
       "sha256": {
-        "main.js": "a61c89409d688559fa31b310cb2f430b7773d3e01b0d9607f982b9345893fea5",
-        "manifest.json": "8fbd72d31f4599cafa302ccd74e449490366d26f954234236f76b80d3a2a3460",
+        "main.js": "dea5af7a884e7b71798f5d9b742af4fa401df306d3536c39e58227bf553ae205",
+        "manifest.json": "fbd65616c3f9d2642f596a50ac8bea76a80ea799a8214d2e7dcf3841404c04bf",
         "styles.css": "6d19321e6da052ed0279fefb6dc8a0f55373c8846a955a0be804485659148213"
       }
     }

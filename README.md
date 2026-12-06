@@ -31,7 +31,7 @@ The plugins are already compiled and included. You do not need Node.js, Git, or 
 - **Text and tag search.** Find words, quoted phrases, and tags such as `#ideas` or `#ideas/design`.
 - **Reading and editing.** Existing notes open in reading mode. New notes open with a heading ready for the title.
 - **Save and return to reading.** Select Save or press **Ctrl/Cmd + Enter** in the editor. Obsidian's normal automatic saving remains active.
-- **Recoverable deletion.** Two confirmations precede moving a note to the vault's local `.trash` folder.
+- **Confirmed deletion.** Two confirmations identify the note before deletion. Mneme follows the file deletion preference selected in Obsidian.
 
 Only Markdown files in the vault root that match the timestamp format appear in Mneme's archive. Attachments are stored in `Adjuntos/`; other files remain accessible through the standard Obsidian workspace.
 
@@ -69,7 +69,7 @@ Mneme works locally without a GitHub account. The included [GitHub App Sync](htt
 
 No client secret or private key is needed. Each device authorizes separately, and its tokens are stored in Obsidian SecretStorage. See the [complete setup guide](https://github.com/sangreprimitiva/obsidian-github-app-sync#connect-github) for configuration, conflicts, exclusions, and recovery.
 
-Synchronization can propagate deletions. Local recovery copies are kept in `.github-app-sync-backups/`, deleted notes go to `.trash/`, and GitHub retains commit history. Account settings, workspaces, credentials, local backups, and trash are excluded from synchronization.
+Synchronization can propagate deletions. Local recovery copies are kept in `.github-app-sync-backups/`, deletion follows your Obsidian file deletion preference, and GitHub retains commit history. Account settings, workspaces, credentials, local backups, and trash are excluded from synchronization. This template uses local trash by default.
 
 ## What's included
 
