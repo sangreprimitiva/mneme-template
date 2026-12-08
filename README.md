@@ -8,7 +8,7 @@
 
 Start with a complete Mneme workspace: a chronological note archive, a calendar, text and tag search, and the native Obsidian editor. Each thought remains an independent Markdown file in your own vault.
 
-[Get started](#get-started) · [Features](#features) · [Synchronization](#optional-synchronization) · [Related projects](#related-projects)
+[Get started](#get-started) · [Features](#features) · [Workspace controls](#workspace-controls) · [Synchronization](#optional-synchronization)
 
 ![Mneme archive and note view](docs/assets/mneme-overview.png)
 
@@ -19,7 +19,7 @@ Requires **Obsidian 1.13.0 or later**.
 1. Select **Use this template → Create a new repository** on GitHub, or download this repository as a ZIP and extract it into a new folder. Choose a private repository if you plan to store personal notes there.
 2. Open that folder as a vault in Obsidian. The repository root is the vault root; keep the included `.obsidian` folder when copying or extracting files.
 3. Enable the included **Mneme** and **GitHub App Sync** plugins under **Settings → Community plugins** when prompted.
-4. Create your first thought with the main button or **Ctrl/Cmd + N**.
+4. Create your first thought with the **+** button or **Ctrl/Cmd + N**.
 
 The plugins are already compiled and included. You do not need Node.js, Git, or a build step to use the vault. The template contains no notes, account settings, authorization tokens, or device-specific workspace state.
 
@@ -27,6 +27,7 @@ The plugins are already compiled and included. You do not need Node.js, Git, or 
 
 - **One thought per file.** New notes use `Pensamientos/YYYY/MM/YYYY-MM-DD-hh-mm-ss.md`, with the filename recording the local date and time of creation.
 - **Chronological previews.** Browse titles, dates, opening text, tags, and image thumbnails from newest to oldest.
+- **Start with the latest thought.** Opening a vault with notes shows the most recent one in reading mode and keeps the mobile thought list collapsed. Use the sidebar button to browse other notes.
 - **A calendar at three scales.** Navigate by day, month, or year. Markers identify periods containing notes.
 - **Text and tag search.** Find words, quoted phrases, and tags such as `#ideas` or `#ideas/design`.
 - **Reading and editing.** Existing notes open in reading mode. New notes open with a heading ready for the title.
@@ -48,11 +49,28 @@ This is an example of the structure created during use, not sample files include
 
 The included Mneme plugin also supports upgrades from older vaults: timestamp notes in the vault root are organized automatically. Existing destination files are never overwritten; a root note that cannot be moved remains visible in the archive and search. Timestamp notes anywhere within `Pensamientos` keep working even if their folder names do not match the date encoded in the filename.
 
+## Workspace controls
+
+Four icons at the bottom of the thought list provide the main controls:
+
+| Control | Action |
+| --- | --- |
+| Search | Open text and tag search. Closing this panel clears its search text. |
+| Calendar | Open day, month, or year navigation. A selected date filter stays visible above the list until you select **Show all**. |
+| Settings | Open the integrated settings panel. |
+| + | Create a new thought with a title heading ready to edit. |
+
+Search, Calendar, and Settings appear in the sidebar when selected. Only one panel is open at a time; select its icon again to close it.
+
+Settings contains **GitHub synchronization** and **Language**, followed by **Switch vault** and **Obsidian settings**. Use **Switch vault** to open Obsidian's native vault picker, including on mobile. Use **Obsidian settings** to open the application's general settings.
+
+![Mneme settings panel](docs/assets/mneme-settings.png)
+
 ## Language
 
 Mneme supports **English** and **Español**. By default it follows the system's primary language: Spanish and English are detected automatically, and other system languages use English.
 
-Open **Settings → Mneme** to select the system default, English, or Español manually. Changes apply immediately without reopening your notes.
+Select **Settings → Language** in Mneme's sidebar to choose the system default, English, or Español manually. The same option is available under **Obsidian settings → Mneme**. Changes apply immediately without reopening your notes.
 
 ## Keyboard shortcuts
 
@@ -67,7 +85,7 @@ The workspace toggle is configured by this template. You can change these assign
 
 ## Use the standard Obsidian workspace
 
-Press **Ctrl/Cmd + Shift + M**, or use the options menu at the bottom of Mneme's sidebar, to restore Obsidian's standard interface. From there, you can open the vault switcher, access other files, and use Obsidian's usual controls.
+Press **Ctrl/Cmd + Shift + M** to toggle Obsidian's standard interface, or run **Mneme: Show or hide the standard Obsidian interface** from the command palette. From there, you can access other files and use Obsidian's usual controls. Switching vaults and opening Obsidian settings are also available directly in Mneme's settings panel.
 
 Disabling Mneme also restores the standard interface. Your notes remain ordinary Markdown files in their original locations.
 

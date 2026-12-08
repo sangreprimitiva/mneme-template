@@ -3,14 +3,14 @@
   "plugins": [
     {
       "id": "mneme",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "minAppVersion": "1.13.0",
       "repository": "sangreprimitiva/obsidian-mneme",
-      "tag": "1.5.0",
+      "tag": "1.6.0",
       "sha256": {
-        "main.js": "de7c4f1a124e2ee1d459c1fa88d7e5a41a5a3af609eadcf77a358d1d8c1f3522",
-        "manifest.json": "4655678d13835e6aa3ae509edf486d932abff7dfc661dcfb55ee064c348548d7",
-        "styles.css": "fc97e83d462d81eb27d0c444df862d92f63b8c5319e621b203221d04af91e7c2"
+        "main.js": "3bb0300e5ad1e6273329b4819447083992f0d773dbc30ae57541f00feebe8773",
+        "manifest.json": "b0bccc0b0b9284481ec966a3f25a974fd598ce94574468f812b14c2fe7453dd5",
+        "styles.css": "1706b9c7a9cf7bcb5eb3750a99a364cc99d13e2f5a164f3ce7648981db557f1c"
       }
     },
     {

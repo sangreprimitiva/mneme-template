@@ -14,7 +14,7 @@ const allowedFiles = new Set([
   '.gitattributes', '.gitignore', 'LICENSE', 'README.md', 'CONTRIBUTING.md', 'SECURITY.md',
   'package.json', 'plugins.lock.json', 'Adjuntos/mneme.svg', '.github/workflows/check.yml',
   'tools/refresh-plugins.mjs', 'tools/validate-template.mjs',
-  'docs/assets/mneme.svg', 'docs/assets/mneme-overview.png',
+  'docs/assets/mneme.svg', 'docs/assets/mneme-overview.png', 'docs/assets/mneme-settings.png',
   ...required.map(name => `.obsidian/${name}`),
   ...lock.plugins.flatMap(plugin => [...allowedRuntimeFiles].map(name => `.obsidian/plugins/${plugin.id}/${name}`)),
 ]);
